@@ -43,7 +43,7 @@ export default function Slot({ slot, channel, value, spinning, locked, onToggleL
       <div className="flex flex-col items-center gap-1.5">
         <span
           aria-hidden
-          className={`h-1.5 w-1.5 rounded-full ${locked ? "bg-accent shadow-[0_0_6px_#d4ff3a]" : "bg-violet-950"}`}
+          className={`h-1.5 w-1.5 rounded-full ${locked ? "led-on" : "bg-violet-950"}`}
         />
         <button
           type="button"

@@ -5,9 +5,29 @@
   --panel: #1a1433;
   --panel-edge: #2a2050;
   --lcd: #0a0716;
-  --lcd-text: #d4ff3a;
-  --accent: #d4ff3a;
-  --accent-metal: linear-gradient(180deg, #f4ffb0 0%, #d4ff3a 45%, #9fd11a 100%);
+  --lcd-text: #6df03a;
+  --accent: #3fd41c;
+  --glow: rgba(63, 212, 28, 0.55);
+  --metal-rim: #0e5a07;
+  /* Green lame: pale yellow-green highlights, vivid emerald mids, deep forest folds */
+  --accent-metal: linear-gradient(
+    165deg,
+    #e4ffb0 0%,
+    #8fe83a 12%,
+    #2fc712 26%,
+    #0f6e08 38%,
+    #34cf14 50%,
+    #c6f78a 60%,
+    #5fdc22 70%,
+    #127a09 84%,
+    #3fd41c 100%
+  );
+  /* Soft fold highlights and shadows, like draped fabric */
+  --folds: radial-gradient(ellipse 55% 140% at 28% -10%, rgba(228, 255, 176, 0.45), transparent 60%),
+    radial-gradient(ellipse 45% 120% at 78% 115%, rgba(8, 50, 4, 0.5), transparent 70%),
+    radial-gradient(ellipse 30% 80% at 62% 20%, rgba(198, 247, 138, 0.3), transparent 70%);
+  /* Fine sparkle grain, like metallic fabric */
+  --sparkle: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120'><filter id='s'><feTurbulence type='fractalNoise' baseFrequency='1.6' numOctaves='1' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.85  0 0 0 0 1  0 0 0 0 0.7  0 0 0 4 -2.4'/></filter><rect width='100%' height='100%' opacity='0.4' filter='url(%23s)'/></svg>");
 }
 
 @theme inline {
@@ -32,29 +52,33 @@ body {
   background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.05 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
 }
 
-/* LCD window: recessed, scanlines, lime glow text */
+/* LCD window: recessed, scanlines, green glow text */
 .lcd {
   background-color: var(--lcd);
-  background-image: repeating-linear-gradient(0deg, rgba(212, 255, 58, 0.04) 0 1px, transparent 1px 3px);
-  box-shadow: inset 0 2px 8px rgba(0, 0, 0, 0.8), inset 0 0 0 1px rgba(212, 255, 58, 0.08);
+  background-image: repeating-linear-gradient(0deg, rgba(63, 212, 28, 0.05) 0 1px, transparent 1px 3px);
+  box-shadow: inset 0 2px 8px rgba(0, 0, 0, 0.8), inset 0 0 0 1px rgba(63, 212, 28, 0.1);
 }
 .lcd-glow {
-  color: var(--lcd-text);
-  text-shadow: 0 0 6px rgba(212, 255, 58, 0.6);
+  color: var(--lcd-text); /* fallback if background-clip:text is unsupported */
+  background: linear-gradient(180deg, #e4ffb0 0%, #7cf040 35%, #2fbf12 58%, #b6f77a 88%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 0 4px var(--glow));
 }
 
-/* Metallic lime surface */
+/* Metallic green surface */
 .metal {
-  background: var(--accent-metal);
+  background: var(--sparkle), var(--folds), var(--accent-metal);
   color: #1a1433;
-  box-shadow: 0 0 14px rgba(212, 255, 58, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.7),
-    0 4px 0 #6f9410;
+  box-shadow: 0 0 16px var(--glow), inset 0 1px 0 rgba(255, 255, 255, 0.7),
+    0 4px 0 var(--metal-rim);
 }
 .metal:active,
 .metal[data-pressed="true"] {
   transform: translateY(3px);
-  box-shadow: 0 0 10px rgba(212, 255, 58, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.5),
-    0 1px 0 #6f9410;
+  box-shadow: 0 0 10px var(--glow), inset 0 1px 0 rgba(255, 255, 255, 0.5),
+    0 1px 0 var(--metal-rim);
 }
 
 /* Rubber pad */
@@ -63,9 +87,15 @@ body {
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06), 0 2px 0 #0d0a1a;
 }
 .pad[aria-pressed="true"] {
-  background: var(--accent-metal);
+  background: var(--sparkle), var(--folds), var(--accent-metal);
   color: #1a1433;
-  box-shadow: 0 0 12px rgba(212, 255, 58, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.6);
+  box-shadow: 0 0 12px var(--glow), inset 0 1px 0 rgba(255, 255, 255, 0.6);
+}
+
+/* Metallic LED bead */
+.led-on {
+  background: radial-gradient(circle at 35% 30%, #e4ffb0 0%, #3fd41c 45%, #0e5a07 100%);
+  box-shadow: 0 0 6px var(--accent);
 }
 
 @keyframes shake {
