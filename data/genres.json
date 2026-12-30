@@ -1,0 +1,224 @@
+{
+  "_meta": {
+    "version": 1,
+    "shape": "country -> genre -> [subgenre]",
+    "note": "Only real, searchable scenes. Each subgenre string is also the search query for Spotify/YouTube links."
+  },
+  "data": {
+    "Japan": {
+      "jazz": ["japanese jazz fusion", "japanese hard bop", "japanese free jazz", "japanese jazz funk"],
+      "pop": ["japanese city pop", "shibuya-kei", "j-pop", "kayokyoku"],
+      "electronic": ["japanese ambient", "japanese techno", "kankyo ongaku"],
+      "rock": ["japanese psychedelic rock", "japanese math rock", "japanese shoegaze", "visual kei"],
+      "hip hop": ["japanese hip hop", "japanese boom bap", "lo-fi jazz hop"],
+      "folk": ["enka", "min'yo", "okinawan folk"]
+    },
+    "South Korea": {
+      "pop": ["k-pop", "korean city pop", "k-indie"],
+      "hip hop": ["korean hip hop", "korean r&b"],
+      "rock": ["korean psychedelic rock", "korean indie rock"],
+      "folk": ["pansori", "trot"]
+    },
+    "Turkey": {
+      "rock": ["anatolian rock", "turkish psych", "turkish rock"],
+      "folk": ["turkish folk", "türkü", "ozan"],
+      "pop": ["turkish pop", "arabesk", "80s turkish pop"],
+      "hip hop": ["turkish hip hop", "turkish trap", "turkish drill"],
+      "electronic": ["turkish deep house", "anatolian electronic"],
+      "classical": ["turkish classical music", "fasıl"]
+    },
+    "Brazil": {
+      "jazz": ["brazilian jazz", "bossa nova", "samba jazz"],
+      "funk": ["baile funk", "funk carioca", "brazilian boogie"],
+      "rock": ["tropicália", "brazilian psychedelic rock"],
+      "pop": ["mpb", "brazilian soul", "axé"],
+      "folk": ["forró", "samba", "choro", "baião"],
+      "hip hop": ["brazilian hip hop", "brazilian trap"],
+      "electronic": ["brazilian phonk", "funk mandelão"]
+    },
+    "Nigeria": {
+      "pop": ["afrobeats", "afropop", "highlife"],
+      "funk": ["afrobeat", "nigerian funk", "nigerian disco"],
+      "hip hop": ["nigerian hip hop", "afro drill"],
+      "folk": ["fuji", "jùjú", "apala"]
+    },
+    "Ghana": {
+      "pop": ["ghanaian highlife", "hiplife", "azonto"],
+      "hip hop": ["asakaa", "ghanaian drill"],
+      "funk": ["ghanaian funk", "burger-highlife"]
+    },
+    "South Africa": {
+      "electronic": ["amapiano", "gqom", "south african house", "kwaito"],
+      "jazz": ["south african jazz", "cape jazz", "marabi"],
+      "folk": ["mbaqanga", "isicathamiya", "maskandi"],
+      "hip hop": ["south african hip hop", "motswako"]
+    },
+    "Ethiopia": {
+      "jazz": ["ethio-jazz", "ethiopian groove"],
+      "folk": ["ethiopian traditional", "tizita"],
+      "pop": ["ethiopian pop"]
+    },
+    "Mali": {
+      "folk": ["desert blues", "wassoulou", "malian griot"],
+      "rock": ["tuareg guitar"]
+    },
+    "DR Congo": {
+      "pop": ["soukous", "congolese rumba", "ndombolo"]
+    },
+    "Egypt": {
+      "pop": ["mahraganat", "egyptian pop", "shaabi"],
+      "classical": ["arabic classical", "tarab"],
+      "funk": ["egyptian funk", "egyptian disco"]
+    },
+    "Iran": {
+      "pop": ["persian pop", "pre-revolution iranian pop"],
+      "classical": ["persian classical music"],
+      "funk": ["iranian funk", "iranian psychedelic"]
+    },
+    "India": {
+      "classical": ["hindustani classical", "carnatic", "qawwali"],
+      "pop": ["bollywood", "indian pop", "punjabi pop"],
+      "hip hop": ["desi hip hop", "gully rap", "punjabi hip hop"],
+      "electronic": ["goa trance", "indian electronic"],
+      "funk": ["bollywood funk", "70s bollywood disco"]
+    },
+    "Indonesia": {
+      "folk": ["gamelan", "dangdut", "keroncong"],
+      "pop": ["indonesian city pop", "indonesian indie"],
+      "electronic": ["funkot"]
+    },
+    "Thailand": {
+      "folk": ["luk thung", "mor lam"],
+      "funk": ["thai funk", "thai psychedelic"],
+      "pop": ["t-pop"]
+    },
+    "United States": {
+      "hip hop": ["atlanta trap", "chicago drill", "brooklyn drill", "memphis rap", "houston chopped and screwed", "detroit hip hop", "bay area hyphy", "new orleans bounce", "boom bap", "west coast g-funk", "plugg", "jersey club"],
+      "jazz": ["hard bop", "spiritual jazz", "bebop", "cool jazz", "soul jazz", "free jazz", "new orleans jazz"],
+      "soul": ["southern soul", "philly soul", "memphis soul", "chicago soul", "northern soul", "neo soul"],
+      "funk": ["p-funk", "go-go", "minneapolis sound", "boogie"],
+      "electronic": ["detroit techno", "chicago house", "footwork", "baltimore club", "new jersey garage", "vaporwave"],
+      "rock": ["southern rock", "garage rock", "midwest emo", "grunge", "stoner rock"],
+      "folk": ["delta blues", "chicago blues", "appalachian folk", "bluegrass", "texas blues"],
+      "country": ["outlaw country", "bakersfield sound", "honky tonk", "americana"]
+    },
+    "Puerto Rico": {
+      "latin": ["reggaeton", "latin trap", "salsa", "bomba", "plena"]
+    },
+    "United Kingdom": {
+      "hip hop": ["uk drill", "grime", "uk hip hop", "road rap"],
+      "electronic": ["uk garage", "jungle", "drum and bass", "dubstep", "2-step", "uk bass", "trip hop", "acid house"],
+      "rock": ["britpop", "post-punk", "shoegaze", "madchester", "nwobhm"],
+      "jazz": ["uk jazz", "acid jazz", "british jazz"],
+      "soul": ["northern soul", "lovers rock", "uk funky"],
+      "folk": ["british folk", "celtic folk", "scottish folk"]
+    },
+    "Ireland": {
+      "folk": ["irish folk", "trad irish", "sean-nós"],
+      "rock": ["irish rock", "irish post-punk"]
+    },
+    "France": {
+      "electronic": ["french house", "french touch", "french electro"],
+      "pop": ["chanson", "yé-yé", "french pop"],
+      "hip hop": ["french hip hop", "french drill", "cloud rap français"],
+      "jazz": ["jazz manouche", "french jazz"]
+    },
+    "Belgium": {
+      "electronic": ["new beat", "belgian techno", "ebm"]
+    },
+    "Netherlands": {
+      "electronic": ["gabber", "hardstyle", "dutch house", "happy hardcore"]
+    },
+    "Germany": {
+      "electronic": ["berlin techno", "minimal techno", "german trance", "deep house"],
+      "rock": ["krautrock", "kosmische musik", "neue deutsche welle", "neue deutsche härte"],
+      "hip hop": ["german hip hop", "deutschrap", "german drill"],
+      "classical": ["german romanticism", "baroque"]
+    },
+    "Italy": {
+      "electronic": ["italo disco", "italo house", "dream house"],
+      "jazz": ["italian jazz", "library music"],
+      "rock": ["italian progressive rock"],
+      "pop": ["canzone napoletana", "italian pop", "cantautori"],
+      "hip hop": ["italian trap", "italian hip hop"]
+    },
+    "Spain": {
+      "folk": ["flamenco", "rumba catalana", "nuevo flamenco"],
+      "latin": ["spanish reggaeton", "spanish trap"]
+    },
+    "Portugal": {
+      "folk": ["fado"],
+      "electronic": ["batida", "lisbon afro house"]
+    },
+    "Greece": {
+      "folk": ["rebetiko", "laïko", "greek folk"],
+      "electronic": ["greek psychedelic"]
+    },
+    "Sweden": {
+      "rock": ["swedish death metal", "swedish indie"],
+      "pop": ["swedish pop", "swedish synthpop"],
+      "electronic": ["swedish house"]
+    },
+    "Norway": {
+      "rock": ["norwegian black metal"],
+      "jazz": ["norwegian jazz", "nordic jazz"]
+    },
+    "Finland": {
+      "rock": ["finnish metal", "finnish rock"],
+      "folk": ["finnish folk", "humppa"],
+      "jazz": ["finnish jazz"]
+    },
+    "Iceland": {
+      "rock": ["icelandic post-rock", "icelandic indie"],
+      "electronic": ["icelandic electronic"]
+    },
+    "Russia": {
+      "rock": ["russian post-punk", "russian rock"],
+      "hip hop": ["russian hip hop", "russian trap"],
+      "classical": ["russian romanticism"],
+      "folk": ["russian folk"]
+    },
+    "Jamaica": {
+      "reggae": ["roots reggae", "dub", "dancehall", "ska", "rocksteady", "lovers rock"]
+    },
+    "Trinidad and Tobago": {
+      "latin": ["soca", "calypso", "steelpan"]
+    },
+    "Cuba": {
+      "latin": ["son cubano", "rumba cubana", "mambo", "cha-cha-chá", "timba"],
+      "jazz": ["cuban jazz", "afro-cuban jazz", "descarga"]
+    },
+    "Colombia": {
+      "latin": ["cumbia", "champeta", "vallenato", "colombian salsa"],
+      "electronic": ["electrocumbia", "colombian house"]
+    },
+    "Mexico": {
+      "latin": ["corridos tumbados", "regional mexican", "norteño", "banda", "mariachi"],
+      "electronic": ["tribal guarachero", "nortec"],
+      "pop": ["mexican indie", "bolero"]
+    },
+    "Peru": {
+      "latin": ["chicha", "peruvian cumbia", "afro-peruvian"],
+      "rock": ["peruvian psychedelic rock"]
+    },
+    "Argentina": {
+      "latin": ["tango", "nuevo tango", "chamamé", "cumbia villera"],
+      "rock": ["rock nacional", "argentine rock"],
+      "hip hop": ["argentine trap", "rkt"]
+    },
+    "Chile": {
+      "folk": ["nueva canción", "cueca"],
+      "latin": ["chilean cumbia"]
+    },
+    "Canada": {
+      "hip hop": ["toronto rap", "toronto drill"],
+      "rock": ["canadian indie", "montreal indie"],
+      "electronic": ["canadian electronic"]
+    },
+    "Australia": {
+      "rock": ["pub rock", "australian psych", "australian indie"],
+      "hip hop": ["australian hip hop", "aussie drill"],
+      "electronic": ["australian electronic", "melbourne bounce"]
+    }
+  }
+}
